@@ -1,0 +1,140 @@
+
+UNIVERSITÉ : UNSTIM/FAST-NATITINGOU
+Licence 3 en Mathématiques et Informatique 
+RAPPORT DE PROJET EN JAVA
+
+Plateforme numérique d'assistance et d'orientation sanitaire basée sur les symptomes déclarés au Bénin
+
+Réalisé par :
+AHOUNOU GEDEON
+Année académique 2025 – 2026
+
+1. Présentation du Projet
+Nom du projet : Mise en place d'une plateforme d'assistance et d'orientation sanitaire basée sur les symptomes declarés
+Cadre : Rapport de mémoire pour l'obtention de la licence en Mathématiques et Informatique (MI)
+Responsable du projet : AHOUNOU N . Gedeon
+Date : 02/03/2026
+2. Contexte et Justification
+I. Contexte
+Dans plusieurs pays, notamment au Bénin, les structures sanitaires connaissent uner forte affluence, y compris pour des affections bénignes telles que les maux de tête, la fièvre légère, les rhumes ou les troubles digestifs simples.
+Par ailleurs, l'accès à l'information médicale fiable reste limité pour une partie de la population. Beaucoup de personnes se tournent vers l'internet, où les informations peuvent être incomplètes, contradictoires ou non vérifiées.
+Dans ce contexte,la mise en place d'une plateforme numérique d'assistance d'orientation sanitaire constitue une solution pertinente pour :
+Fournir des informations générales fiables
+Orienter les utilisateurs vers une prise en charge adaptée
+Sensibiliser aux situations nécessitant une consultation médicale
+Cette plateforme ne vise pas à remplacer le médecin, mais à offrir une assistance informative et préventive.
+
+II. Justification
+La mise en place d'un système de gestion des notes répond à un besoin réel et urgent des établissements. Elle permettra de réduire les erreurs de saisie, d'accélérer la production des bulletins, de faciliter l'accès aux informations pour l'ensemble des parties prenantes et de renforcer la transparence dans le suivi des résultats scolaires. Ce projet s'inscrit ainsi dans une démarche de modernisation et d'amélioration continue de la qualité du service éducatif.
+3. Objectifs du Projet
+3.1- Objectif general
+⦁	Mettre en place une plateforme numérique d’assistance et d’orientation sanitaire permettant d’analyser les symptômes déclarés par un utilisateur et de lui fournir des recommandations générales adaptées
+3.2- Objectifs Spécifiques
+⦁	Concevoir une interface intuitive pour la saisie des symptômes.
+⦁	Développer un système d’authentification sécurisé.
+⦁	Mettre en place une base de données des affections bénignes.
+⦁	Implémenter un moteur d’analyse basé sur des règles logiques.
+⦁	Générer des recommandations générales (repos, hydratation, surveillance).
+⦁	Intégrer un système d’alerte pour les symptômes potentiellement graves.
+⦁	Assurer la confidentialité des données des utilisateurs.
+⦁	Permettre la consultation de l’historique des requêtes.
+4. Public Cible
+Utilisateurs Principaux
+Les professionnels de la santé : médecins généralistes, docteurs, infirmiers(ères), pharmaciens, kynésithérapeutes...
+Utilisateur secondaire
+La population béninoise 
+Parties Prenantes 
+Les investisseurs , le ministère de la santé
+5- Description des Besoins 
+5.1-Besoins Fonctionnels
+⦁	Gestion des utilisateurs
+Le système doit permettre :
+L’inscription d’un utilisateur avec ses informations de base.
+La connexion via identifiant et mot de passe.
+La modification des informations du profil.
+La suppression du compte utilisateur.
+La gestion sécurisée des sessions.
+⦁	Gestion des symptômes
+Le système doit permettre :
+La sélection de symptômes à partir d’une liste prédéfinie.
+L’ajout d’une description complémentaire.
+L’enregistrement des symptômes saisis.
+La validation des données avant traitement.
+⦁	Analyse et orientation
+Le système doit :
+Analyser les symptômes déclarés.
+Associer les symptômes à des affections bénignes possibles.
+Identifier les symptômes à risque.
+Générer des recommandations générales adaptées.
+Afficher un message d’alerte en cas de gravité potentielle.
+⦁	Restitution des résultats
+Le système doit afficher :
+Les informations générales liées aux symptômes.
+Des conseils de prudence (repos, hydratation, surveillance).
+Une recommandation explicite de consulter un professionnel de santé si nécessaire.
+⦁	Historique
+Le système doit permettre :
+La consultation de l’historique des demandes.
+La suppression de l’historique si l’utilisateur le souhaite.
+⦁	Sécurité
+Le système doit :
+Protéger les mots de passe (hachage).
+Empêcher l’accès non autorisé aux données.
+Garantir la confidentialité des informations personnelles.
+
+5.2 Besoins Non Fonctionnels
+⦁	Performance
+Le temps de réponse du système ne doit pas dépasser quelques secondes.
+Le traitement des symptômes doit être rapide et fluide.
+⦁	Sécurité
+Les données doivent être chiffrées ou protégées.
+L’accès doit être authentifié.
+Le système doit respecter la confidentialité des données médicales.
+⦁	Fiabilité
+Le système doit être stable.
+Il ne doit pas générer d’erreurs critiques lors de l’analyse.
+Les résultats doivent être cohérents avec les règles programmées.
+⦁	Disponibilité
+La plateforme doit être accessible 24h/24.
+Elle doit fonctionner correctement sur différents navigateurs (si version web).
+⦁	Ergonomie
+L’interface doit être simple et intuitive.
+Les menus doivent être clairs.
+Les messages doivent être compréhensibles par tous.
+⦁	Maintenabilité
+Le code doit être structuré (architecture MVC).
+Le système doit pouvoir être mis à jour facilement.
+L’ajout de nouvelles affections doit être possible sans modifier toute l’architecture.
+⦁	Contraintes éthiques
+Le système ne doit pas établir un diagnostic médical.
+Il ne doit pas prescrire de médicaments.
+Il doit afficher un message précisant qu’il ne remplace pas un professionnel de santé.
+
+Perimètre du projet
+🔵 Inclus dans le projet
+Le projet couvre les éléments suivants :
+La conception et le développement d’une plateforme numérique d’assistance et d’orientation sanitaire.
+La gestion des utilisateurs (inscription, connexion, gestion du profil).
+La saisie structurée des symptômes par l’utilisateur.
+L’analyse des symptômes à l’aide d’un moteur basé sur des règles logiques.
+La génération de recommandations générales de prudence (repos, hydratation, surveillance).
+L’affichage d’alertes en cas de symptômes potentiellement graves.
+La gestion d’un historique des demandes effectuées par l’utilisateur.
+La sécurisation des données personnelles.
+La mise en place d’une base de données pour stocker :
+Les utilisateurs
+Les symptômes
+Les affections bénignes
+Les recommandations associées
+🔴 Non inclus dans le projet
+Le projet ne couvre pas les éléments suivants :
+L’établissement d’un diagnostic médical.
+La prescription de médicaments ou de traitements médicaux.
+La prise en charge des urgences médicales.
+La consultation directe avec un médecin en ligne.
+L’intégration d’un système d’intelligence artificielle avancé (machine learning).
+La gestion complète d’un dossier médical hospitalier.
+L’intégration avec des systèmes hospitaliers existants.
+La responsabilité médicale liée aux décisions prises par l’utilisateur
+
+
